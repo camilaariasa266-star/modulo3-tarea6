@@ -1,0 +1,4 @@
+{"mensaje": "Incidencia registrada",
+"tipo": "Inundacion",
+  "descripcion": "se reporta inundacion en el  parque y esta lleva 5 dias"
+}

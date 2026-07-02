@@ -1,0 +1,13 @@
+POST http://localhost:3000/registro
+
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+### otra incidencia 
+POST http://localhost:3000/incidencia
+Content-Type: application/json
+
+{
+  "tipo": "Inundacion",
+  "descripcion": "se reporta inundacion en el  parque y esta lleva 5 dias"
